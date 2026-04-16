@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Этапы строительства | ETHÉREAL ARCHIVE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f9f9f9", "on-secondary": "#effcf0", "on-primary": "#f0f9ff",
+                        "secondary": "#566259", "secondary-dim": "#4a564d", "on-tertiary-fixed": "#3a4851",
+                        "surface": "#f9f9f9", "secondary-fixed": "#d9e6da", "on-secondary-fixed-variant": "#525e55",
+                        "surface-tint": "#4a626d", "on-primary-fixed": "#2b424d", "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e4e9ea", "on-primary-fixed-variant": "#475f6a", "background": "#f9f9f9",
+                        "surface-container-highest": "#dde4e5", "outline-variant": "#adb3b4", "on-primary-container": "#3e5560",
+                        "error-dim": "#4e0309", "tertiary-fixed-dim": "#d3e2ed", "primary-dim": "#3e5661", "on-error": "#fff7f6",
+                        "tertiary-container": "#e1f0fb", "error": "#9f403d", "primary-fixed": "#cde6f4", "tertiary-dim": "#47555e",
+                        "on-surface-variant": "#5a6061", "primary-container": "#cde6f4", "on-tertiary-fixed-variant": "#56656e",
+                        "primary": "#4a626d", "error-container": "#fe8983", "inverse-on-surface": "#9c9d9d", "tertiary": "#53616a",
+                        "on-secondary-fixed": "#36423a", "outline": "#757c7d", "surface-container": "#ebeeef", "inverse-primary": "#cde6f4",
+                        "on-tertiary": "#f4faff", "surface-dim": "#d4dbdd", "secondary-fixed-dim": "#cbd8cc", "primary-fixed-dim": "#bfd8e5",
+                        "inverse-surface": "#0c0f0f", "on-background": "#2d3435", "on-error-container": "#752121", "tertiary-fixed": "#e1f0fb",
+                        "surface-container-low": "#f2f4f4", "on-tertiary-container": "#4c5a63", "on-secondary-container": "#49554c",
+                        "surface-variant": "#dde4e5", "on-surface": "#2d3435", "secondary-container": "#d9e6da"
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                    fontFamily: { "headline": ["Space Grotesk"], "body": ["Inter"], "label": ["Inter"] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed">
+
+    <header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-neutral-900/80 backdrop-blur-xl">
+        <div class="flex justify-between items-center px-10 py-6 max-w-[1440px] mx-auto">
+            <a href="index.html" class="flex items-center gap-4 cursor-pointer">
+                <span class="material-symbols-outlined text-blue-900 dark:text-blue-200">account_balance</span>
+                <span class="text-xl font-bold tracking-tighter text-neutral-900 dark:text-neutral-50">ETHÉREAL
+                    ARCHIVE</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-10 font-['Space_Grotesk'] uppercase tracking-widest text-sm">
+                <a href="index.html"
+                    class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 transition-opacity">Главная</a>
+                <a href="types.html"
+                    class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 transition-opacity">Виды
+                    архитектуры</a>
+                <a href="architect.html"
+                    class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 transition-opacity">Архитектор</a>
+                <a href="construction.html"
+                    class="text-blue-600 dark:text-blue-400 font-bold border-b-2 border-blue-600">Строительство</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <span
+                    class="material-symbols-outlined text-blue-900 dark:text-blue-200 cursor-pointer hover:opacity-70">search</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24 px-6 md:px-10 lg:px-20 max-w-[1440px] mx-auto">
+        <section class="mb-24 flex flex-col items-start max-w-4xl">
+            <h1 class="text-6xl md:text-8xl font-bold tracking-tighter leading-none text-on-surface mb-8">Жизненный Цикл
+                <br /> Архитектуры</h1>
+            <p class="text-xl text-on-surface-variant max-w-2xl leading-relaxed">От первого эскиза до воплощения в
+                бетоне и стекле. Исследуйте процесс трансформации идеи в материальное наследие Бишкека.</p>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-7 group">
+                <div
+                    class="bg-surface-container-lowest rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl hover:shadow-neutral-500/10 h-full flex flex-col">
+                    <div class="aspect-[16/9] overflow-hidden relative"><img alt="Архитектурная идея"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR3oz7SHZfeGFaVR0MEPCtYq97KYtF7OISNA6-sF8bHHi6tOPbNVIpTyluRAFrINqVuq-T1punuS0nnlysGYe2LaMk805uBWKVDMFS90ZWKqm4qGyshWoorhgICdG5trprY5UfFC4Wmz0s8JxNd_Sgoe58iDmXWvJ132PkyJc3_0n98Xym4MACwomumyn9Pte3FjMpZ5U1aQgq7kE9yxFKA4TN3mhFDjsYI3XU2goYnkjdmsNK9-960EO_LQXRxT2gZjA4Ilmt-Q" />
+                        <div
+                            class="absolute top-6 left-6 bg-surface-container-lowest/90 backdrop-blur px-6 py-2 rounded-full font-headline text-sm tracking-widest uppercase">
+                            01. Идея</div>
+                    </div>
+                    <div class="p-10 flex-grow">
+                        <h2 class="text-4xl font-bold mb-6 tracking-tight">Рождение Концепции</h2>
+                        <p class="text-on-surface-variant leading-relaxed text-lg mb-8">Все начинается с видения. В
+                            эпоху модернизма идеи рождались из стремления к функциональности и новой эстетике,
+                            вдохновленной социальными изменениями и техническим прогрессом.</p>
+                        <div class="flex flex-wrap gap-3"><span
+                                class="px-5 py-2 bg-surface-container rounded-full text-xs font-medium uppercase tracking-wider text-on-surface-variant">Эскиз</span><span
+                                class="px-5 py-2 bg-surface-container rounded-full text-xs font-medium uppercase tracking-wider text-on-surface-variant">Философия</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-5 group">
+                <div
+                    class="bg-surface-container-low rounded-lg overflow-hidden h-full flex flex-col transition-all duration-500">
+                    <div class="aspect-square overflow-hidden relative"><img alt="Проектирование"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXnRFZX_zwPH3dnRD9YcQQDdEC6nAc-vqLo_7r8YZivLeVXWQ2keZTLCXEobpEnv5dQqNgPyBpWkVl0CQroVoIGlkmlucyKw_C-ehtRgQiGKY6ho5ksYnDpSzCk6iJ8Lj0RglYB-_0yzJwtanf6ioj4qdB00ykxuBiv38-kMQeEZUX_aG9J0s9TuPtjpRzsuUTmoYh4s2uDEG0qnqBi_-dfaKFmQaFPU77-u7YdOZXCT6Y1VhKtujBAHwtx2I2NkGs_ho4ZUKapQ" />
+                        <div
+                            class="absolute top-6 left-6 bg-surface-container-lowest/90 backdrop-blur px-6 py-2 rounded-full font-headline text-sm tracking-widest uppercase">
+                            02. Проект</div>
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-3xl font-bold mb-4 tracking-tight">Чертеж и Точность</h3>
+                        <p class="text-on-surface-variant leading-relaxed">Техническая документация переносит
+                            абстрактную мечту на бумагу. Каждый расчет определяет прочность и долговечность будущего
+                            сооружения.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-12 group mt-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 bg-white rounded-lg overflow-hidden">
+                    <div class="p-12 md:p-20 flex flex-col justify-center order-2 lg:order-1">
+                        <div class="mb-6 font-headline text-sm tracking-widest uppercase text-primary">03. Готовое
+                            Здание</div>
+                        <h2 class="text-5xl font-bold mb-8 tracking-tight leading-tight">Триумф Реализации</h2>
+                        <p class="text-xl text-on-surface-variant leading-relaxed mb-10">Финальная точка — когда
+                            строительные леса сняты, и здание начинает свою жизнь как часть городского ландшафта,
+                            формируя идентичность города и комфорт его жителей.</p><button
+                            class="w-fit px-10 py-5 bg-primary text-on-primary rounded-xl font-bold text-lg transition-transform duration-300 hover:scale-[1.02] active:scale-95">Исследовать
+                            Объекты</button>
+                    </div>
+                    <div class="relative min-h-[400px] order-1 lg:order-2 overflow-hidden"><img alt="Завершенное здание"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMOGYKDErvMYUrbrfvW7oHVHJF9VZ9MnH941rtduafbavJ4hl9f4fLOteeCbXvg2lJBhpfyL7OyJlG2fG9nlQVQ7YjfpqZbnMXcmf1LXQVmFtXuSjXxzKT8l-9aCiseTajE7bvI_m2k9FybOcQrtIux4_-l-awvo4FyZhS8iVTVUm7xHbPTj5bBadFKB9DzVGAF5GBxOR2Ab3EwTPpUgDiJKvs0jlsNm--r2UjkNPnT7iKSiJgfbOe6-NDijQU8QDy5xBo9MXo5g" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-32 p-16 bg-surface-container-low rounded-lg grid grid-cols-1 md:grid-cols-3 gap-16">
+            <div class="flex flex-col gap-2"><span
+                    class="text-5xl font-black font-headline text-primary">120+</span><span
+                    class="text-sm font-medium uppercase tracking-widest text-on-surface-variant">Архивных
+                    Чертежей</span></div>
+            <div class="flex flex-col gap-2"><span class="text-5xl font-black font-headline text-primary">45</span><span
+                    class="text-sm font-medium uppercase tracking-widest text-on-surface-variant">Уникальных
+                    Проектов</span></div>
+            <div class="flex flex-col gap-2"><span class="text-5xl font-black font-headline text-primary">15</span><span
+                    class="text-sm font-medium uppercase tracking-widest text-on-surface-variant">Лет
+                    Исследований</span></div>
+        </section>
+    </main>
+
+    <footer class="bg-neutral-50 dark:bg-neutral-950 w-full py-20 px-10 border-t border-neutral-200/20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 max-w-[1440px] mx-auto">
+            <div class="flex flex-col gap-6"><span
+                    class="font-['Space_Grotesk'] font-bold text-neutral-900 dark:text-white text-xl">ETHÉREAL
+                    ARCHIVE</span>
+                <p class="font-['Inter'] text-xs tracking-wide leading-relaxed text-neutral-400 dark:text-neutral-500">
+                    Цифровой архив архитектурного наследия Бишкека. Мы сохраняем историю через призму модернизма и
+                    геометрии.</p>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-2">Навигация</h4><a href="index.html"
+                    class="text-neutral-400 hover:text-blue-600 transition-colors text-xs uppercase tracking-wide">Главная</a><a
+                    href="types.html"
+                    class="text-neutral-400 hover:text-blue-600 transition-colors text-xs uppercase tracking-wide">Виды
+                    архитектуры</a><a href="architect.html"
+                    class="text-neutral-400 hover:text-blue-600 transition-colors text-xs uppercase tracking-wide">Архитектор</a><a
+                    href="construction.html"
+                    class="text-neutral-900 dark:text-white font-semibold text-xs uppercase tracking-wide">Строительство</a>
+            </div>
+            <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-2">Правовая информация</h4><a
+                    class="text-neutral-400 hover:text-blue-600 transition-colors text-xs"
+                    href="#">Конфиденциальность</a><a
+                    class="text-neutral-400 hover:text-blue-600 transition-colors text-xs" href="#">Контакты</a><a
+                    class="text-neutral-400 hover:text-blue-600 transition-colors text-xs" href="#">О проекте</a>
+            </div>
+            <div class="flex flex-col gap-6">
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-2">Подписка</h4>
+                <div class="relative"><input
+                        class="w-full bg-surface-container-high border-none rounded-md px-4 py-3 text-sm focus:ring-2 focus:ring-primary-container transition-all"
+                        placeholder="Email" type="email" /></div>
+            </div>
+        </div>
+        <div class="max-w-[1440px] mx-auto mt-20 pt-8 border-t border-neutral-200/10 flex justify-between items-center">
+            <p class="font-['Inter'] text-xs tracking-wide text-neutral-400">© 2024 Bishkek Architectural Archive. All
+                Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

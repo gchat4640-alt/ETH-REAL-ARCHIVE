@@ -60,14 +60,16 @@
 
     <header
         class="fixed top-0 w-full z-50 bg-white/80 dark:bg-neutral-900/80 backdrop-blur-xl transition-all duration-300">
-        <div class="flex justify-between items-center px-10 py-6 max-w-[1440px] mx-auto">
-            <a href="index.html" class="flex items-center gap-4 cursor-pointer">
+        <div class="flex justify-between items-center px-4 md:px-10 py-4 md:py-6 max-w-[1440px] mx-auto">
+            <a href="index.html" class="flex items-center gap-2 md:gap-4 cursor-pointer">
                 <span class="material-symbols-outlined text-blue-900 dark:text-blue-200">account_balance</span>
                 <span
-                    class="text-xl font-bold tracking-tighter text-neutral-900 dark:text-neutral-50 font-headline">ETHÉREAL
+                    class="text-sm md:text-xl font-bold tracking-tighter text-neutral-900 dark:text-neutral-50 font-headline">ETHÉREAL
                     ARCHIVE</span>
             </a>
-            <nav class="hidden md:flex gap-8 items-center">
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex gap-6 md:gap-8 items-center">
                 <a href="index.html"
                     class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 font-['Space_Grotesk'] uppercase tracking-widest text-sm transition-opacity duration-300 hover:opacity-70">Главная</a>
                 <a href="types.html"
@@ -78,83 +80,108 @@
                 <a href="construction.html"
                     class="text-neutral-500 dark:text-neutral-400 hover:text-neutral-900 font-['Space_Grotesk'] uppercase tracking-widest text-sm transition-opacity duration-300 hover:opacity-70">Строительство</a>
             </nav>
-            <div class="flex items-center gap-6">
+
+            <!-- Mobile Burger Button -->
+            <button id="menuBtn"
+                class="md:hidden flex items-center justify-center w-10 h-10 rounded-full hover:bg-neutral-100 transition-colors">
+                <span class="material-symbols-outlined text-blue-900 text-2xl">menu</span>
+            </button>
+
+            <div class="hidden md:flex items-center gap-4 md:gap-6">
                 <span class="material-symbols-outlined cursor-pointer hover:opacity-70 transition-opacity">search</span>
             </div>
         </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white/95 backdrop-blur-lg border-t border-neutral-100 py-4 px-4 flex flex-col gap-3 shadow-lg">
+            <a href="index.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-600 hover:bg-neutral-50 py-2 px-3 rounded-lg transition-colors">Главная</a>
+            <a href="types.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-600 hover:bg-neutral-50 py-2 px-3 rounded-lg transition-colors">Виды
+                архитектуры</a>
+            <a href="architect.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-blue-600 font-bold py-2 px-3 rounded-lg bg-blue-50">Архитектор</a>
+            <a href="construction.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-600 hover:bg-neutral-50 py-2 px-3 rounded-lg transition-colors">Строительство</a>
+        </div>
     </header>
 
-    <main class="pt-32 pb-20">
-        <section class="px-10 md:px-32 mb-32">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+    <main class="pt-24 md:pt-32 pb-16 md:pb-20">
+        <section class="px-4 md:px-10 lg:px-32 mb-16 md:mb-32">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-end">
                 <div class="lg:col-span-7"><span
-                        class="font-headline uppercase tracking-[0.3em] text-primary mb-6 block text-sm">Профессия</span>
+                        class="font-headline uppercase tracking-[0.3em] text-primary mb-4 md:mb-6 block text-xs md:text-sm">Профессия</span>
                     <h1
-                        class="text-6xl md:text-8xl font-headline font-bold leading-[0.9] tracking-tighter text-on-surface mb-12">
+                        class="text-4xl md:text-6xl lg:text-8xl font-headline font-bold leading-[1.1] md:leading-[0.9] tracking-tighter text-on-surface mb-8 md:mb-12">
                         Зодчий <br /> <span class="text-outline-variant">пространства.</span></h1>
-                    <p class="text-xl md:text-2xl text-on-surface-variant leading-relaxed max-w-2xl">Архитектор — это не
-                        просто проектировщик зданий. Это философ формы, инженер смыслов и куратор человеческого опыта в
-                        городской среде.</p>
+                    <p class="text-base md:text-xl lg:text-2xl text-on-surface-variant leading-relaxed max-w-2xl">
+                        Архитектор — это не просто проектировщик зданий. Это философ формы, инженер смыслов и куратор
+                        человеческого опыта в городской среде.</p>
                 </div>
-                <div class="lg:col-span-5 relative">
+                <div class="lg:col-span-5 relative mt-8 lg:mt-0">
                     <div class="aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-low"><img
                             class="w-full h-full object-cover grayscale opacity-90 hover:scale-105 transition-transform duration-700"
                             alt="architectural blueprint"
                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7gicARZ9-LAGARay7O22plCR58wfEwuDl4goahF6LCkAqj5mFGYbwZDD1rz8PjO0ji8BU8UzkX70Tw_bjqCupdqOTN1bEDtejbvroueuODXGrWrJfQbn8mH9qalByZooVX-zbpSBHqkBfNe--eykp2uvlpnWtjBNTYHcOrkUK91yHRJo6WriTROODXDHYmNP_qD2C8LB3GDEIvQ-2_gwGUvkwXH7Xc6YV_dN8072la7mf04e7vigokAVgVKnFJO2IhKhp4gTuOA" />
                     </div>
                     <div
-                        class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-8 rounded-lg shadow-2xl shadow-neutral-500/10 max-w-xs hidden md:block">
-                        <p class="text-sm font-headline tracking-widest uppercase text-primary mb-2">Определение</p>
-                        <p class="text-sm leading-relaxed text-on-surface-variant italic">"Архитектура — это застывшая
-                            музыка." — Иоганн Вольфганг фон Гёте</p>
+                        class="absolute -bottom-6 -left-4 md:-bottom-8 md:-left-8 bg-surface-container-lowest p-4 md:p-8 rounded-lg shadow-2xl shadow-neutral-500/10 max-w-[200px] md:max-w-xs hidden sm:block">
+                        <p class="text-xs md:text-sm font-headline tracking-widest uppercase text-primary mb-2">
+                            Определение</p>
+                        <p class="text-xs md:text-sm leading-relaxed text-on-surface-variant italic">"Архитектура — это
+                            застывшая музыка." — Иоганн Вольфганг фон Гёте</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="bg-surface-container-low py-32 px-10 md:px-32">
+        <section class="bg-surface-container-low py-16 md:py-32 px-4 md:px-10 lg:px-32">
             <div class="max-w-[1440px] mx-auto">
-                <div class="flex flex-col md:flex-row gap-20">
+                <div class="flex flex-col md:flex-row gap-12 md:gap-20">
                     <div class="md:w-1/3">
-                        <h2 class="text-4xl font-headline font-bold tracking-tight mb-8">Чем занимается архитектор?</h2>
-                        <div class="flex flex-col gap-6">
-                            <div class="p-6 bg-surface-container-lowest rounded-lg"><span
-                                    class="material-symbols-outlined text-primary mb-4">architecture</span>
-                                <h3 class="font-headline font-bold text-lg mb-2">Проектирование</h3>
-                                <p class="text-sm text-on-surface-variant leading-relaxed">Создание концептуальных схем
-                                    и чертежей, определяющих облик и функциональность будущего строения.</p>
+                        <h2 class="text-3xl md:text-4xl font-headline font-bold tracking-tight mb-6 md:mb-8">Чем
+                            занимается архитектор?</h2>
+                        <div class="flex flex-col gap-4 md:gap-6">
+                            <div class="p-4 md:p-6 bg-surface-container-lowest rounded-lg"><span
+                                    class="material-symbols-outlined text-primary mb-3 md:mb-4">architecture</span>
+                                <h3 class="font-headline font-bold text-base md:text-lg mb-2">Проектирование</h3>
+                                <p class="text-xs md:text-sm text-on-surface-variant leading-relaxed">Создание
+                                    концептуальных схем и чертежей, определяющих облик и функциональность будущего
+                                    строения.</p>
                             </div>
-                            <div class="p-6 bg-surface-container-lowest rounded-lg"><span
-                                    class="material-symbols-outlined text-primary mb-4">construction</span>
-                                <h3 class="font-headline font-bold text-lg mb-2">Надзор</h3>
-                                <p class="text-sm text-on-surface-variant leading-relaxed">Авторский контроль за
-                                    реализацией проекта на строительной площадке для сохранения исходного замысла.</p>
+                            <div class="p-4 md:p-6 bg-surface-container-lowest rounded-lg"><span
+                                    class="material-symbols-outlined text-primary mb-3 md:mb-4">construction</span>
+                                <h3 class="font-headline font-bold text-base md:text-lg mb-2">Надзор</h3>
+                                <p class="text-xs md:text-sm text-on-surface-variant leading-relaxed">Авторский контроль
+                                    за реализацией проекта на строительной площадке для сохранения исходного замысла.
+                                </p>
                             </div>
                         </div>
                     </div>
                     <div class="md:w-2/3 flex flex-col justify-center">
-                        <div class="space-y-12 max-w-3xl">
+                        <div class="space-y-8 md:space-y-12 max-w-3xl">
                             <div class="group">
-                                <h4 class="text-xs font-headline uppercase tracking-widest text-primary mb-4">01.
-                                    Социальный контекст</h4>
+                                <h4 class="text-xs font-headline uppercase tracking-widest text-primary mb-3 md:mb-4">
+                                    01. Социальный контекст</h4>
                                 <p
-                                    class="text-2xl font-light text-on-surface leading-snug group-hover:text-primary transition-colors">
+                                    class="text-lg md:text-2xl font-light text-on-surface leading-snug group-hover:text-primary transition-colors">
                                     Архитектор анализирует потребности общества, создавая пространства, которые
                                     способствуют взаимодействию и улучшают качество жизни горожан.</p>
                             </div>
                             <div class="group">
-                                <h4 class="text-xs font-headline uppercase tracking-widest text-primary mb-4">02.
-                                    Эстетика и Функциональность</h4>
+                                <h4 class="text-xs font-headline uppercase tracking-widest text-primary mb-3 md:mb-4">
+                                    02. Эстетика и Функциональность</h4>
                                 <p
-                                    class="text-2xl font-light text-on-surface leading-snug group-hover:text-primary transition-colors">
+                                    class="text-lg md:text-2xl font-light text-on-surface leading-snug group-hover:text-primary transition-colors">
                                     Поиск баланса между визуальной гармонией и практической пользой — главная дилемма и
                                     высшая цель любого архитектурного произведения.</p>
                             </div>
                             <div class="group">
-                                <h4 class="text-xs font-headline uppercase tracking-widest text-primary mb-4">03.
-                                    Технологический синтез</h4>
+                                <h4 class="text-xs font-headline uppercase tracking-widest text-primary mb-3 md:mb-4">
+                                    03. Технологический синтез</h4>
                                 <p
-                                    class="text-2xl font-light text-on-surface leading-snug group-hover:text-primary transition-colors">
+                                    class="text-lg md:text-2xl font-light text-on-surface leading-snug group-hover:text-primary transition-colors">
                                     Интеграция инновационных материалов и инженерных систем в единый художественный
                                     образ, отвечающий требованиям устойчивого развития.</p>
                             </div>
@@ -164,62 +191,67 @@
             </div>
         </section>
 
-        <section class="py-32 px-10 md:px-32 max-w-[1440px] mx-auto">
-            <div class="mb-20 text-center">
-                <h2 class="text-5xl font-headline font-bold tracking-tighter mb-4">Мастера и их наследие</h2>
-                <p class="text-on-surface-variant max-w-xl mx-auto">Личности, определившие облик современной цивилизации
-                    через призму бетона, стекла и стали.</p>
+        <section class="py-16 md:py-32 px-4 md:px-10 lg:px-32 max-w-[1440px] mx-auto">
+            <div class="mb-12 md:mb-20 text-center">
+                <h2 class="text-3xl md:text-5xl font-headline font-bold tracking-tighter mb-4">Мастера и их наследие
+                </h2>
+                <p class="text-on-surface-variant max-w-xl mx-auto text-sm md:text-base">Личности, определившие облик
+                    современной цивилизации через призму бетона, стекла и стали.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto lg:h-[900px]">
-                <div class="md:col-span-8 group relative overflow-hidden rounded-lg bg-surface-container-high"><img
-                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 h-auto lg:h-[900px]">
+                <div
+                    class="md:col-span-8 group relative overflow-hidden rounded-lg bg-surface-container-high min-h-[300px]">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         alt="Le Corbusier"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8RPG4h4oDpzYgXqRFlkJpmT3P909L_QUlLxk3vAfNJBnIC3RADVzVdnAbBlKXmq4iF7iOW7ZEv96hNlm7bEiqdMPIVVs9bWr5ApsJ1yRqDcpFWmyA_7PPSRBTBbh_EOT2gMm7KskMjLxdTRjEHJ0mtbk0OPmRj5v616jTmJiolrkj0v8_MebMwrF6zSd_OUsfIhkz0T1k_9euam14tl1GGfLfEIKAbL4Lc0yXwBwecY8DUqyb6Flyv4X5RhyPDfHGe4-ufGYA9g" />
                     <div
                         class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity">
                     </div>
-                    <div class="absolute bottom-0 left-0 p-10"><span
+                    <div class="absolute bottom-0 left-0 p-4 md:p-10"><span
                             class="text-white/70 text-xs font-headline uppercase tracking-widest mb-2 block">Пионер
                             модернизма</span>
-                        <h3 class="text-4xl text-white font-headline font-bold">Ле Корбюзье</h3>
-                        <p class="text-white/80 max-w-md mt-4 text-sm leading-relaxed">Основоположник архитектурного
-                            модернизма и функционализма, чьи "пять отправных точек" изменили подход к проектированию
-                            зданий во всем мире.</p>
+                        <h3 class="text-2xl md:text-4xl text-white font-headline font-bold">Ле Корбюзье</h3>
+                        <p
+                            class="text-white/80 max-w-md mt-2 md:mt-4 text-xs md:text-sm leading-relaxed hidden md:block">
+                            Основоположник архитектурного модернизма и функционализма, чьи "пять отправных точек"
+                            изменили подход к проектированию зданий во всем мире.</p>
                     </div>
                 </div>
-                <div class="md:col-span-4 group relative overflow-hidden rounded-lg bg-surface-container"><img
-                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                <div class="md:col-span-4 group relative overflow-hidden rounded-lg bg-surface-container min-h-[250px]">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         alt="Zaha Hadid"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe630wjgKS4WwdGC9VmYkcVrp2ivWUV1md8VKIMd-Bb6j2p6JRXXuBCuxwEIIhrQwLxGTW9bFUuZcHlI88vcHUHtgnQaQQ5OgqmRNPOKvyNR4xXHJkyf2pIXBnNcGlyGHPTBGX1agjLrnZDFB-eg3vNaZL-k76w-SjZRsXKNXUJ3wJiNTJhLv8QN7e3lbUqqI9jrVYvYSwV77goID09UombD9Gyr3jGE-sl18oYIOn6QMra6b7cqbHt9s57YL86XcztCeOTve13Q" />
                     <div
                         class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-40 group-hover:opacity-70 transition-opacity">
                     </div>
-                    <div class="absolute bottom-0 left-0 p-8"><span
+                    <div class="absolute bottom-0 left-0 p-4 md:p-8"><span
                             class="text-white/70 text-xs font-headline uppercase tracking-widest mb-2 block">Королева
                             кривых</span>
-                        <h3 class="text-2xl text-white font-headline font-bold">Заха Хадид</h3>
+                        <h3 class="text-xl md:text-2xl text-white font-headline font-bold">Заха Хадид</h3>
                     </div>
                 </div>
                 <div
-                    class="md:col-span-4 group relative overflow-hidden rounded-lg bg-primary text-on-primary p-8 flex flex-col justify-between">
+                    class="md:col-span-4 group relative overflow-hidden rounded-lg bg-primary text-on-primary p-6 md:p-8 flex flex-col justify-between min-h-[200px]">
                     <div><span
-                            class="text-xs font-headline uppercase tracking-widest mb-4 block opacity-80">Органическая
+                            class="text-xs font-headline uppercase tracking-widest mb-3 md:mb-4 block opacity-80">Органическая
                             архитектура</span>
-                        <h3 class="text-3xl font-headline font-bold leading-tight">Фрэнк Ллойд Райт</h3>
+                        <h3 class="text-2xl md:text-3xl font-headline font-bold leading-tight">Фрэнк Ллойд Райт</h3>
                     </div>
-                    <p class="text-sm opacity-80 leading-relaxed mt-6">Создатель стиля прерий, стремившийся к гармонии
-                        между человеческим жильем и окружающей природой.</p>
+                    <p class="text-xs md:text-sm opacity-80 leading-relaxed mt-4 md:mt-6">Создатель стиля прерий,
+                        стремившийся к гармонии между человеческим жильем и окружающей природой.</p>
                 </div>
-                <div class="md:col-span-8 group relative overflow-hidden rounded-lg bg-surface-container-high"><img
-                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                <div
+                    class="md:col-span-8 group relative overflow-hidden rounded-lg bg-surface-container-high min-h-[300px]">
+                    <img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         alt="Brutalist architecture"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrIwa18pLLngTg0o2WYzI6XLXujS4a496weDTqbaOk1T9JkIi9S-tCCaIq0FYhB9XZIAhAkQvMT3iRHKVisH0xKGPGGuad1YeLgMfA46TJFXHnHSn4LW9y9iiPkUMqnSEAKrlUGyZuLTmEMW9FEW_oOs7hRcCi-JxyzBA51WfgXMRjkTFUJNE62IwpaioGc-fZuAIDG5gdpIGxWzqjw4G1thbB0tNobIkiXN1a7YdvCpqoj63CCf-kAbKBnjlfcDgO2vDQb5z_-A" />
                     <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-transparent"></div>
-                    <div class="absolute inset-0 p-10 flex flex-col justify-center max-w-md">
-                        <h3 class="text-3xl text-white font-headline font-bold mb-4">Архитектура Бишкека</h3>
-                        <p class="text-white/80 text-sm leading-relaxed mb-6">Исследуйте уникальный пласт советского
-                            модернизма, который сформировал идентичность нашей столицы через монументальные формы и
-                            открытые пространства.</p><a href="types.html"
+                    <div class="absolute inset-0 p-6 md:p-10 flex flex-col justify-center max-w-md">
+                        <h3 class="text-2xl md:text-3xl text-white font-headline font-bold mb-2 md:mb-4">Архитектура
+                            Бишкека</h3>
+                        <p class="text-white/80 text-xs md:text-sm leading-relaxed mb-4 md:mb-6">Исследуйте уникальный
+                            пласт советского модернизма, который сформировал идентичность нашей столицы через
+                            монументальные формы и открытые пространства.</p><a href="types.html"
                             class="inline-flex items-center gap-2 text-white font-headline text-xs uppercase tracking-[0.2em] hover:translate-x-2 transition-transform">Перейти
                             в архив <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
                     </div>
@@ -227,30 +259,31 @@
             </div>
         </section>
 
-        <section class="py-32 bg-white flex flex-col items-center text-center px-10"><span
-                class="material-symbols-outlined text-6xl text-primary-container mb-8"
+        <section class="py-16 md:py-32 bg-white flex flex-col items-center text-center px-4 md:px-10"><span
+                class="material-symbols-outlined text-4xl md:text-6xl text-primary-container mb-6 md:mb-8"
                 style="font-variation-settings: 'FILL' 1;">format_quote</span>
-            <h2 class="text-3xl md:text-5xl font-headline font-bold max-w-4xl leading-tight mb-12">"Архитектура должна
-                говорить о своем времени и месте, но стремиться к вневременности."</h2>
-            <div class="flex gap-4"><button
-                    class="bg-primary text-on-primary px-10 py-5 rounded-xl font-headline uppercase tracking-widest text-xs hover:scale-[1.02] active:scale-95 transition-all">Стать
+            <h2 class="text-2xl md:text-3xl lg:text-5xl font-headline font-bold max-w-4xl leading-tight mb-8 md:mb-12">
+                "Архитектура должна говорить о своем времени и месте, но стремиться к вневременности."</h2>
+            <div class="flex flex-col sm:flex-row gap-3 md:gap-4"><button
+                    class="bg-primary text-on-primary px-6 md:px-10 py-3 md:py-5 rounded-xl font-headline uppercase tracking-widest text-xs hover:scale-[1.02] active:scale-95 transition-all">Стать
                     архитектором</button><button
-                    class="bg-surface-container-low text-primary px-10 py-5 rounded-xl font-headline uppercase tracking-widest text-xs hover:bg-surface-container transition-colors">Узнать
+                    class="bg-surface-container-low text-primary px-6 md:px-10 py-3 md:py-5 rounded-xl font-headline uppercase tracking-widest text-xs hover:bg-surface-container transition-colors">Узнать
                     больше</button></div>
         </section>
     </main>
 
-    <footer class="bg-neutral-50 dark:bg-neutral-950 w-full py-20 px-10 border-t border-neutral-200/20">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 max-w-[1440px] mx-auto">
+    <footer
+        class="bg-neutral-50 dark:bg-neutral-950 w-full py-12 md:py-20 px-4 md:px-10 border-t border-neutral-200/20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 max-w-[1440px] mx-auto">
             <div><span
-                    class="font-['Space_Grotesk'] font-bold text-neutral-900 dark:text-white text-xl block mb-6">ETHÉREAL
+                    class="font-['Space_Grotesk'] font-bold text-neutral-900 dark:text-white text-lg md:text-xl block mb-4 md:mb-6">ETHÉREAL
                     ARCHIVE</span>
                 <p class="text-neutral-400 dark:text-neutral-500 font-['Inter'] text-xs tracking-wide leading-relaxed">©
                     2024 Bishkek Architectural Archive. All Rights Reserved.</p>
             </div>
             <div>
-                <h4 class="font-headline text-sm font-bold mb-6 text-blue-900 dark:text-blue-100">Навигация</h4>
-                <ul class="flex flex-col gap-4">
+                <h4 class="font-headline text-sm font-bold mb-4 md:mb-6 text-blue-900 dark:text-blue-100">Навигация</h4>
+                <ul class="flex flex-col gap-2 md:gap-4">
                     <li><a href="index.html"
                             class="font-['Inter'] text-xs text-neutral-400 dark:text-neutral-500 hover:text-blue-600 transition-colors uppercase tracking-widest">Главная</a>
                     </li>
@@ -266,8 +299,9 @@
                 </ul>
             </div>
             <div>
-                <h4 class="font-headline text-sm font-bold mb-6 text-blue-900 dark:text-blue-100">Информация</h4>
-                <ul class="flex flex-col gap-4">
+                <h4 class="font-headline text-sm font-bold mb-4 md:mb-6 text-blue-900 dark:text-blue-100">Информация
+                </h4>
+                <ul class="flex flex-col gap-2 md:gap-4">
                     <li><a class="font-['Inter'] text-xs text-neutral-400 dark:text-neutral-500 hover:text-blue-600 transition-colors uppercase tracking-widest"
                             href="#">Конфиденциальность</a></li>
                     <li><a class="font-['Inter'] text-xs text-neutral-400 dark:text-neutral-500 hover:text-blue-600 transition-colors uppercase tracking-widest"
@@ -277,7 +311,8 @@
                 </ul>
             </div>
             <div>
-                <h4 class="font-headline text-sm font-bold mb-6 text-blue-900 dark:text-blue-100">Следите за нами</h4>
+                <h4 class="font-headline text-sm font-bold mb-4 md:mb-6 text-blue-900 dark:text-blue-100">Следите за
+                    нами</h4>
                 <div class="flex gap-4"><span
                         class="material-symbols-outlined text-neutral-400 cursor-pointer hover:text-primary">share</span><span
                         class="material-symbols-outlined text-neutral-400 cursor-pointer hover:text-primary">language</span>
@@ -285,6 +320,12 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+    </script>
 </body>
 
 </html>

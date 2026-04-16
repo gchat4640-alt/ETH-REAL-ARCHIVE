@@ -59,11 +59,14 @@
 <body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
 
     <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl tonal-shift bg-neutral-50">
-        <div class="flex justify-between items-center px-10 py-6 max-w-[1440px] mx-auto">
-            <a href="index.html" class="flex items-center gap-4 cursor-pointer">
+        <div class="flex justify-between items-center px-4 md:px-10 py-4 md:py-6 max-w-[1440px] mx-auto">
+            <a href="index.html" class="flex items-center gap-2 md:gap-4 cursor-pointer">
                 <span class="material-symbols-outlined text-blue-900">account_balance</span>
-                <span class="text-xl font-bold tracking-tighter text-neutral-900 font-headline">ETHÉREAL ARCHIVE</span>
+                <span class="text-sm md:text-xl font-bold tracking-tighter text-neutral-900 font-headline">ETHÉREAL
+                    ARCHIVE</span>
             </a>
+
+            <!-- Desktop Navigation -->
             <div class="hidden md:flex items-center gap-10 font-['Space_Grotesk'] uppercase tracking-widest text-sm">
                 <a href="index.html" class="text-blue-600 font-bold border-b-2 border-blue-600">Главная</a>
                 <a href="types.html" class="text-neutral-500 hover:text-neutral-900 transition-opacity">Виды
@@ -73,21 +76,46 @@
                 <a href="construction.html"
                     class="text-neutral-500 hover:text-neutral-900 transition-opacity">Строительство</a>
             </div>
-            <div class="flex items-center gap-6"><button class="hover:opacity-70 transition-opacity"><span
-                        class="material-symbols-outlined text-blue-900">search</span></button></div>
+
+            <!-- Mobile Burger Button -->
+            <button id="menuBtn"
+                class="md:hidden flex items-center justify-center w-10 h-10 rounded-full hover:bg-neutral-100 transition-colors">
+                <span class="material-symbols-outlined text-blue-900 text-2xl">menu</span>
+            </button>
+
+            <div class="hidden md:flex items-center gap-6">
+                <button class="hover:opacity-70 transition-opacity"><span
+                        class="material-symbols-outlined text-blue-900">search</span></button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white/95 backdrop-blur-lg border-t border-neutral-100 py-4 px-4 flex flex-col gap-3 shadow-lg">
+            <a href="index.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-blue-600 font-bold py-2 px-3 rounded-lg bg-blue-50">Главная</a>
+            <a href="types.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-600 hover:bg-neutral-50 py-2 px-3 rounded-lg transition-colors">Виды
+                архитектуры</a>
+            <a href="architect.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-600 hover:bg-neutral-50 py-2 px-3 rounded-lg transition-colors">Архитектор</a>
+            <a href="construction.html"
+                class="font-['Space_Grotesk'] uppercase tracking-widest text-sm text-neutral-600 hover:bg-neutral-50 py-2 px-3 rounded-lg transition-colors">Строительство</a>
         </div>
     </nav>
 
-    <main class="pt-32 pb-24 px-10 max-w-[1440px] mx-auto">
-        <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end mb-24">
-            <div class="lg:col-span-5 pb-8">
-                <p class="font-headline text-sm uppercase tracking-[0.3em] text-primary mb-6">Архитектурный Альманах</p>
-                <p class="text-2xl leading-relaxed text-on-surface-variant font-light italic">Исследование форм, материи
-                    и пространства Бишкека сквозь призму советского модернизма и будущего цифровой архитектуры.</p>
+    <main class="pt-24 md:pt-32 pb-24 px-4 md:px-10 max-w-[1440px] mx-auto">
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-end mb-16 md:mb-24">
+            <div class="lg:col-span-5 pb-4 md:pb-8">
+                <p class="font-headline text-xs md:text-sm uppercase tracking-[0.3em] text-primary mb-4 md:mb-6">
+                    Архитектурный Альманах</p>
+                <p class="text-lg md:text-2xl leading-relaxed text-on-surface-variant font-light italic">Исследование
+                    форм, материи и пространства Бишкека сквозь призму советского модернизма и будущего цифровой
+                    архитектуры.</p>
             </div>
             <div class="lg:col-span-7">
-                <div class="relative overflow-hidden rounded-lg aspect-[16/9] group"><img
-                        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                <div class="relative overflow-hidden rounded-lg aspect-[16/9] group">
+                    <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
                         alt="Brutalist facade"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE8XFHifv517j2HZRzmZqwPVvKh5jQDNQUuAipXT44TLfFnB7KnH5K4baJmAn_jTE8S9TsDywoNxwu8mVGS-pXjGReDA3YLBsSHXwiH72rNPkpPAhf-R4qfmyrmwckh2kgjM_9nWqTO9YDoq2JRWiZ2WgmmBIaK_cGgluyGid26T5rz_vDn4ZdHN9TNwAxuJjuYbSjyki2H8kMluRqKNQdPF9Cx9LW7m7AlujVEo9i6ED9jYog0tSPfzYTPEB6xgwosXu9b09Uag" />
                     <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
@@ -95,82 +123,92 @@
             </div>
         </section>
 
-        <section class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             <a href="types.html"
-                class="group relative overflow-hidden bg-surface-container-lowest rounded-lg p-10 flex flex-col justify-between aspect-square transition-all duration-500 hover:bg-surface-container shadow-neutral-500/5">
-                <div class="flex justify-between items-start"><span
-                        class="material-symbols-outlined text-primary text-4xl">account_balance_wallet</span><span
-                        class="font-headline text-xs tracking-widest text-outline">01</span></div>
+                class="group relative overflow-hidden bg-surface-container-lowest rounded-lg p-6 md:p-10 flex flex-col justify-between aspect-square transition-all duration-500 hover:shadow-2xl hover:shadow-neutral-500/10">
+                <div class="flex justify-between items-start">
+                    <span
+                        class="material-symbols-outlined text-primary text-3xl md:text-4xl">account_balance_wallet</span>
+                    <span class="font-headline text-xs tracking-widest text-outline">01</span>
+                </div>
                 <div>
                     <h3
-                        class="font-headline text-2xl font-bold tracking-tight mb-4 group-hover:translate-x-2 transition-transform duration-300">
+                        class="font-headline text-xl md:text-2xl font-bold tracking-tight mb-3 md:mb-4 group-hover:translate-x-2 transition-transform duration-300">
                         Виды архитектуры</h3>
                     <p
-                        class="text-on-surface-variant text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        class="text-on-surface-variant text-xs md:text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                         От классических ансамблей до авангардных решений советского периода.</p>
                 </div>
                 <div
-                    class="absolute bottom-0 right-0 w-32 h-32 opacity-5 translate-x-8 translate-y-8 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-700">
-                    <span class="material-symbols-outlined text-[8rem]">account_balance_wallet</span></div>
+                    class="absolute bottom-0 right-0 w-24 h-24 md:w-32 md:h-32 opacity-5 translate-x-8 translate-y-8 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-700">
+                    <span class="material-symbols-outlined text-[6rem] md:text-[8rem]">account_balance_wallet</span>
+                </div>
             </a>
             <a href="architect.html"
-                class="group relative overflow-hidden bg-surface-container-lowest rounded-lg p-10 flex flex-col justify-between aspect-square transition-all duration-500 hover:bg-surface-container shadow-neutral-500/5">
-                <div class="flex justify-between items-start"><span
-                        class="material-symbols-outlined text-primary text-4xl">architecture</span><span
-                        class="font-headline text-xs tracking-widest text-outline">02</span></div>
+                class="group relative overflow-hidden bg-surface-container-lowest rounded-lg p-6 md:p-10 flex flex-col justify-between aspect-square transition-all duration-500 hover:shadow-2xl hover:shadow-neutral-500/10">
+                <div class="flex justify-between items-start">
+                    <span class="material-symbols-outlined text-primary text-3xl md:text-4xl">architecture</span>
+                    <span class="font-headline text-xs tracking-widest text-outline">02</span>
+                </div>
                 <div>
                     <h3
-                        class="font-headline text-2xl font-bold tracking-tight mb-4 group-hover:translate-x-2 transition-transform duration-300">
+                        class="font-headline text-xl md:text-2xl font-bold tracking-tight mb-3 md:mb-4 group-hover:translate-x-2 transition-transform duration-300">
                         Архитектор</h3>
                     <p
-                        class="text-on-surface-variant text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        class="text-on-surface-variant text-xs md:text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                         Личности, создавшие облик города. История идей и творческих поисков.</p>
                 </div>
                 <div
-                    class="absolute bottom-0 right-0 w-32 h-32 opacity-5 translate-x-8 translate-y-8 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-700">
-                    <span class="material-symbols-outlined text-[8rem]">architecture</span></div>
+                    class="absolute bottom-0 right-0 w-24 h-24 md:w-32 md:h-32 opacity-5 translate-x-8 translate-y-8 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-700">
+                    <span class="material-symbols-outlined text-[6rem] md:text-[8rem]">architecture</span>
+                </div>
             </a>
             <a href="construction.html"
-                class="group relative overflow-hidden bg-surface-container-lowest rounded-lg p-10 flex flex-col justify-between aspect-square transition-all duration-500 hover:bg-surface-container shadow-neutral-500/5">
-                <div class="flex justify-between items-start"><span
-                        class="material-symbols-outlined text-primary text-4xl">construction</span><span
-                        class="font-headline text-xs tracking-widest text-outline">03</span></div>
+                class="group relative overflow-hidden bg-surface-container-lowest rounded-lg p-6 md:p-10 flex flex-col justify-between aspect-square transition-all duration-500 hover:shadow-2xl hover:shadow-neutral-500/10">
+                <div class="flex justify-between items-start">
+                    <span class="material-symbols-outlined text-primary text-3xl md:text-4xl">construction</span>
+                    <span class="font-headline text-xs tracking-widest text-outline">03</span>
+                </div>
                 <div>
                     <h3
-                        class="font-headline text-2xl font-bold tracking-tight mb-4 group-hover:translate-x-2 transition-transform duration-300">
+                        class="font-headline text-xl md:text-2xl font-bold tracking-tight mb-3 md:mb-4 group-hover:translate-x-2 transition-transform duration-300">
                         Строительство</h3>
                     <p
-                        class="text-on-surface-variant text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        class="text-on-surface-variant text-xs md:text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                         Технологии прошлого и инновации будущего в строительном искусстве.</p>
                 </div>
                 <div
-                    class="absolute bottom-0 right-0 w-32 h-32 opacity-5 translate-x-8 translate-y-8 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-700">
-                    <span class="material-symbols-outlined text-[8rem]">construction</span></div>
+                    class="absolute bottom-0 right-0 w-24 h-24 md:w-32 md:h-32 opacity-5 translate-x-8 translate-y-8 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform duration-700">
+                    <span class="material-symbols-outlined text-[6rem] md:text-[8rem]">construction</span>
+                </div>
             </a>
         </section>
 
-        <section class="mt-32 grid grid-cols-1 md:grid-cols-2 gap-20">
+        <section class="mt-16 md:mt-32 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
             <div class="relative">
                 <div class="absolute -top-10 -left-10 w-40 h-40 hero-gradient rounded-full blur-[80px] opacity-20">
                 </div>
-                <div class="relative z-10 space-y-8"><span
-                        class="inline-block px-4 py-1 rounded-full border border-outline-variant/30 text-[10px] font-headline uppercase tracking-widest text-outline">Экспозиция
+                <div class="relative z-10 space-y-6 md:space-y-8">
+                    <span
+                        class="inline-block px-3 md:px-4 py-1 rounded-full border border-outline-variant/30 text-[10px] font-headline uppercase tracking-widest text-outline">Экспозиция
                         месяца</span>
-                    <h2 class="text-4xl font-headline font-bold leading-tight max-w-sm">Симфония Бетона и Света</h2>
-                    <p class="text-on-surface-variant leading-relaxed max-w-md">В этом месяце мы погружаемся в эстетику
-                        необработанных поверхностей. Узнайте, как советский брутализм стал фундаментом для современного
-                        понимания минимализма.</p><button
+                    <h2 class="text-2xl md:text-4xl font-headline font-bold leading-tight max-w-sm">Симфония Бетона и
+                        Света</h2>
+                    <p class="text-on-surface-variant leading-relaxed max-w-md text-sm md:text-base">В этом месяце мы
+                        погружаемся в эстетику необработанных поверхностей. Узнайте, как советский брутализм стал
+                        фундаментом для современного понимания минимализма.</p>
+                    <button
                         class="group flex items-center gap-4 text-sm font-headline font-bold uppercase tracking-widest text-primary">Читать
                         дальше<span
                             class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_forward</span></button>
                 </div>
             </div>
-            <div class="grid grid-cols-2 gap-6 items-center">
-                <div class="rounded-lg overflow-hidden h-[400px]"><img alt="Modern architecture"
+            <div class="grid grid-cols-2 gap-4 md:gap-6 items-center">
+                <div class="rounded-lg overflow-hidden h-[250px] md:h-[400px]"><img alt="Modern architecture"
                         class="w-full h-full object-cover grayscale brightness-90"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Yw2y7N-o9Fd96K58vH-MvWUoJ5I216MrmPcYScLN_f_H2VZbf-yKX7Oqqqv0ojhnHH9JLDFMPib1eEnJTHRM9WXG4-gFf_zBoEc-hUTnCA0L_HgkWFnZ1tBl_QWdm9CIwKuL5LsaocEj6DXSNhsrkSoDtiS0S8VwPqehUUZ_D_ZXET_pHf6sRZQpJbv5-HgspnxecL4c9Tv4T_feeR4zOYjJlUHFigdmjbZiMNyLJlUjJLF-0fIdb3nQC4KKiRfRSwU5Twx1Og" />
                 </div>
-                <div class="rounded-lg overflow-hidden h-[300px] mt-20"><img alt="Stairs detail"
+                <div class="rounded-lg overflow-hidden h-[180px] md:h-[300px] mt-10 md:mt-20"><img alt="Stairs detail"
                         class="w-full h-full object-cover"
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg5eo_qs7zQa3cp0yuVLAWeLSUKJPqF7XxqERu2lL35rmbMC9CUTZJFCETNSU73tiNkAQAZmfkGwctUxN6_f2ICWd4VdoHdohhjk6ntqu9n2C2W1e-SkVKoCmWDlSurGJ_q8cPTXXpNWMrCQ1kA9dy1Z6V2F3_9Wf2M0js9dzf2Cc83LbVyCruNL5Hm2zot470nW8hRqsB8Sgbbxyttab6OF55mtvIt6YryVC4ytwgeGSnUjGkJkba-2ODzOodaKcBVlPr7-xaMQ" />
                 </div>
@@ -178,14 +216,14 @@
         </section>
     </main>
 
-    <footer class="bg-neutral-50 py-20 px-10 border-t border-neutral-200/20">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 max-w-[1440px] mx-auto">
-            <div class="space-y-6">
-                <h4 class="font-['Space_Grotesk'] font-bold text-neutral-900 text-lg">ETHÉREAL ARCHIVE</h4>
+    <footer class="bg-neutral-50 py-12 md:py-20 px-4 md:px-10 border-t border-neutral-200/20">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 max-w-[1440px] mx-auto">
+            <div class="space-y-4 md:space-y-6">
+                <h4 class="font-['Space_Grotesk'] font-bold text-neutral-900 text-lg md:text-xl">ETHÉREAL ARCHIVE</h4>
                 <p class="font-['Inter'] text-xs tracking-wide leading-relaxed text-neutral-400">Цифровой архив
                     архитектурного наследия, объединяющий историю и современные образовательные практики.</p>
             </div>
-            <div class="flex flex-col gap-4"><span
+            <div class="flex flex-col gap-3 md:gap-4"><span
                     class="font-headline text-xs uppercase tracking-widest text-primary mb-2">Навигация</span><a
                     href="index.html"
                     class="text-neutral-400 hover:text-blue-600 transition-colors font-['Inter'] text-xs uppercase">Главная</a><a
@@ -196,7 +234,7 @@
                     href="construction.html"
                     class="text-neutral-400 hover:text-blue-600 transition-colors font-['Inter'] text-xs uppercase">Строительство</a>
             </div>
-            <div class="flex flex-col gap-4"><span
+            <div class="flex flex-col gap-3 md:gap-4"><span
                     class="font-headline text-xs uppercase tracking-widest text-primary mb-2">Информация</span><a
                     class="text-neutral-400 hover:text-blue-600 transition-colors font-['Inter'] text-xs uppercase"
                     href="#">Конфиденциальность</a><a
@@ -204,7 +242,7 @@
                     href="#">Контакты</a><a
                     class="text-neutral-400 hover:text-blue-600 transition-colors font-['Inter'] text-xs uppercase"
                     href="#">О проекте</a></div>
-            <div class="flex flex-col gap-6"><span
+            <div class="flex flex-col gap-4 md:gap-6"><span
                     class="font-headline text-xs uppercase tracking-widest text-primary">Подписка</span>
                 <div class="flex gap-2"><input
                         class="bg-surface-container-high border-none rounded-full px-4 py-2 text-xs w-full focus:ring-1 focus:ring-primary"
@@ -213,7 +251,8 @@
                             class="material-symbols-outlined text-sm">send</span></button></div>
             </div>
         </div>
-        <div class="max-w-[1440px] mx-auto mt-20 pt-8 border-t border-neutral-200/10 flex justify-between items-center">
+        <div
+            class="max-w-[1440px] mx-auto mt-12 md:mt-20 pt-6 md:pt-8 border-t border-neutral-200/10 flex flex-col md:flex-row justify-between items-center gap-4">
             <p class="font-['Inter'] text-[10px] text-neutral-400 uppercase tracking-widest">© 2024 Bishkek
                 Architectural Archive. All Rights Reserved.</p>
             <div class="flex gap-6"><span
@@ -222,6 +261,14 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
 </body>
 
 </html>
